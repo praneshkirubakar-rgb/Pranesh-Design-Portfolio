@@ -255,11 +255,53 @@ h2 { font-size: clamp(1.65rem, 2.8vw, 2.15rem); line-height: 1.25; letter-spacin
 .manufacturing-summary { margin-top: 44px; max-width: 76ch; }
 .manufacturing-summary h2 { font-size: 1.65rem; margin-bottom: 16px; }
 .manufacturing-summary p { margin-top: 12px; color: var(--muted); }
+.wheelchair-card-visual { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 18px 34px 38px; }
+.wheelchair-card-visual img { min-height: 0; mix-blend-mode: normal; }
+.wheelchair-page .case-heading { max-width: 940px; }
+.wheelchair-page .case-heading h1 { font-size: clamp(2.6rem, 5.5vw, 4.5rem); }
+.wheelchair-page .case-facts dt, .wheelchair-page .case-facts dd, .wheelchair-page .timeline-date { font-size: .875rem; }
+.wheelchair-overview { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.wheelchair-overview .gallery-image { padding: 20px; background: #f0f1f3; }
+.wheelchair-overview img { width: 100%; height: 360px; object-fit: contain; }
+.wheelchair-overview figcaption, .wheelchair-detail-grid figcaption { margin-top: 10px; color: var(--muted); font-size: .875rem; }
+.wheelchair-brief { display: grid; grid-template-columns: 1.5fr 1fr; align-items: start; gap: 64px; padding-top: 48px; }
+.wheelchair-brief h2 { margin-top: 9px; max-width: 25ch; }
+.wheelchair-brief p, .wheelchair-contribution p { color: var(--muted); margin-top: 16px; }
+.wheelchair-metrics { border-block: 1px solid var(--line); padding-block: 20px; }
+.wheelchair-metrics > div + div { margin-top: 22px; }
+.wheelchair-metrics dt { font-size: .875rem; color: var(--muted); }
+.wheelchair-metrics dd { font-size: 2rem; font-weight: 600; line-height: 1.4; }
+.wheelchair-metrics dd span { display: block; font-size: .875rem; color: var(--muted); font-weight: 400; }
+.wheelchair-contribution { border-left: 2px solid var(--accent); padding-left: 24px; margin-top: 36px; max-width: 82ch; }
+.wheelchair-contribution h2 { font-size: 1.5rem; }
+.wheelchair-evidence { padding-top: 48px; }
+.wheelchair-detail-grid { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 40px; }
+.wheelchair-detail-grid > figure .gallery-image { padding: 18px; }
+.wheelchair-detail-grid > figure img { width: 100%; max-height: 360px; object-fit: contain; }
+.caster-comparison h3 { font-size: 1.2rem; line-height: 1.4; }
+.caster-comparison > p { color: var(--muted); margin-top: 10px; }
+.caster-images { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+.caster-images .gallery-image { padding: 10px; }
+.caster-images img { width: 100%; height: 160px; object-fit: contain; }
+.project-credit { color: var(--muted); font-size: .875rem; max-width: 92ch; margin-bottom: 32px; }
+@media (max-width: 900px) {
+  .wheelchair-brief { grid-template-columns: 1.4fr 1fr; gap: 32px; }
+  .wheelchair-detail-grid { gap: 26px; }
+  .wheelchair-overview img { height: 300px; }
+}
 @media (max-width: 760px) {
   .case-nav { flex-direction: column; align-items: stretch; }
   .case-nav > div { justify-content: flex-start; gap: 4px; }
   .case-nav > div a { font-size: .875rem; }
   .project-card--wide .project-copy { padding: 22px; }
+  .wheelchair-overview, .wheelchair-brief, .wheelchair-detail-grid { grid-template-columns: 1fr; gap: 24px; }
+  .wheelchair-overview img { height: 330px; }
+  .wheelchair-brief, .wheelchair-evidence { padding-top: 36px; }
+  .wheelchair-brief h2 { max-width: none; }
+  .wheelchair-contribution { padding-left: 18px; margin-top: 30px; }
+  .wheelchair-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .wheelchair-metrics > div + div { margin-top: 0; }
+  .caster-images img { height: 180px; }
 }
 @media (max-width: 480px) {
   .project-card--wide { grid-template-columns: 1fr; }
@@ -269,3 +311,4 @@ h2 { font-size: clamp(1.65rem, 2.8vw, 2.15rem); line-height: 1.25; letter-spacin
   .case-nav > div a { padding-inline: 10px; }
   .manufacturing-page .case-heading h1 { font-size: 2.65rem; }
 }
+
