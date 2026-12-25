@@ -380,3 +380,34 @@ h2 { font-size: clamp(1.65rem, 2.8vw, 2.15rem); line-height: 1.25; letter-spacin
   .upcoming-section { padding-block: 32px 40px; }
 }
 
+/* About Me opening */
+.about-hero { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 64px; padding-block: 64px 58px; border-bottom: 1px solid var(--line); }
+.about-introduction { max-width: 65ch; }
+.about-introduction .eyebrow { font-size: .875rem; }
+.about-introduction h1 { font-size: clamp(2.2rem, 4.1vw, 3.6rem); line-height: 1.12; letter-spacing: -.055em; margin-block: 14px 13px; }
+.about-role { color: var(--accent); font-size: 1rem; font-weight: 550; margin-bottom: 23px; }
+.about-lead { color: var(--ink); font-size: 1.08rem; line-height: 1.8; }
+.about-interests { color: var(--muted); margin-top: 16px; line-height: 1.8; }
+.about-hero .hero-actions { gap: 24px; margin-top: 27px; }
+.academic-card { background: var(--wash); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; }
+.academic-card .eyebrow { font-size: .875rem; margin-bottom: 13px; }
+.academic-card h2 { font-size: clamp(1.35rem, 2.3vw, 1.7rem); letter-spacing: -.035em; line-height: 1.35; }
+.academic-honors { color: var(--muted); font-size: .95rem; margin-top: 9px; }
+.academic-facts { margin-top: 25px; border-top: 1px solid #d9dde2; }
+.academic-facts > div { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding-top: 16px; }
+.academic-facts dt { color: var(--muted); font-size: .875rem; }
+.academic-facts dd { font-size: 1rem; font-weight: 600; white-space: nowrap; }
+@media (max-width: 1000px) {
+  .about-hero { gap: 36px; grid-template-columns: 1.2fr 1fr; }
+  .academic-card { padding: 24px; }
+}
+@media (max-width: 760px) {
+  .about-hero { grid-template-columns: 1fr; gap: 30px; padding-block: 37px 38px; }
+  .about-introduction { max-width: none; }
+  .about-introduction h1 { font-size: clamp(2.2rem, 6.4vw, 3.1rem); }
+  .about-role { margin-bottom: 18px; }
+  .about-lead { font-size: 1rem; }
+  .about-hero .hero-actions { gap: 20px; }
+  .academic-card { padding: 23px; }
+}
+
