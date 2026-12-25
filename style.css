@@ -312,3 +312,71 @@ h2 { font-size: clamp(1.65rem, 2.8vw, 2.15rem); line-height: 1.25; letter-spacin
   .manufacturing-page .case-heading h1 { font-size: 2.65rem; }
 }
 
+/* Combined Formula SAE case study */
+.case-opening-note { margin-top: 18px; color: var(--muted); font-size: 1rem; line-height: 1.75; max-width: 70ch; }
+.fsae-opening { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 44px; margin-block: 44px 30px; }
+.fsae-opening .case-heading { padding: 0; max-width: none; }
+.fsae-opening .case-heading h1 { font-size: clamp(2.8rem, 5.5vw, 4.4rem); }
+.fsae-opening .case-intro { font-size: 1.1rem; line-height: 1.75; }
+.fsae-opening .case-cover { padding: 20px 18px 16px; }
+.fsae-opening .case-cover img { height: 300px; }
+.fsae-page .case-facts { grid-template-columns: 1.2fr 1fr 1.2fr; margin-bottom: 24px; }
+.fsae-page .case-facts dt, .fsae-page .case-facts dd { font-size: .875rem; }
+.fsae-contents { margin-bottom: 28px; }
+.fsae-contents > span { display: block; font-size: .875rem; color: var(--muted); margin-bottom: 11px; }
+.fsae-contents > div { display: flex; flex-wrap: wrap; gap: 10px; }
+.fsae-contents a { padding: 7px 14px; border: 1px solid var(--line); border-radius: 5px; font-size: .875rem; text-decoration: none; }
+.fsae-contents a:hover { background: var(--wash); color: var(--accent); border-color: #c7a6aa; }
+.fsae-component { padding-block: 38px 42px; border-top: 1px solid var(--line); }
+.fsae-component h2 { margin-top: 8px; }
+.fsae-component .eyebrow { font-size: .875rem; }
+.fsae-component-grid { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 44px; }
+.fsae-bodywork-copy { max-width: 86ch; }
+.component-intro { color: var(--muted); margin-top: 16px; font-size: 1.05rem; }
+.engineering-points { padding-left: 20px; margin-block: 18px 0; color: var(--muted); }
+.engineering-points li + li { margin-top: 10px; }
+.fsae-visual .gallery-image { padding: 18px; background: #e9ebef; }
+.fsae-visual img { width: 100%; height: 250px; object-fit: contain; }
+.fsae-visual figcaption { margin-top: 10px; color: var(--muted); font-size: .875rem; }
+.fsae-visual.flow-visual { background: none; }
+.fsae-visual.flow-visual .gallery-image { background: #292a2c; }
+.fsae-archive { margin-top: 26px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 6px; }
+.fsae-archive summary { color: var(--accent); font-size: .95rem; font-weight: 550; cursor: pointer; }
+.fsae-archive summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+.fsae-archive-body { padding-top: 18px; }
+.fsae-archive .process-section { padding-top: 0; }
+.fsae-archive .gallery-section { padding-top: 30px; }
+.fsae-archive .section-heading h3 { font-size: 1.4rem; letter-spacing: -.025em; margin-top: 8px; }
+.fsae-archive .timeline-step h4 { font-size: 1.05rem; font-weight: 600; line-height: 1.4; margin-block: 8px; }
+.fsae-archive .timeline-date { font-size: .875rem; }
+.fsae-archive .manufacturing-summary h3 { font-size: 1.25rem; margin-bottom: 12px; }
+.fsae-archive .project-note { margin-bottom: 8px; }
+.fsae-archive .project-note h3 { font-size: 1rem; margin-bottom: 6px; }
+.upcoming-section { padding-block: 42px 56px; border-top: 1px solid var(--line); }
+.upcoming-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+.upcoming-grid article { padding-top: 18px; border-top: 2px solid #cdd2d8; }
+.upcoming-status { color: var(--accent); font-size: .875rem; font-weight: 550; margin-bottom: 8px; }
+.upcoming-grid h3 { font-size: 1.35rem; letter-spacing: -.025em; line-height: 1.4; }
+.upcoming-grid article > p:last-child { color: var(--muted); margin-top: 10px; max-width: 54ch; }
+.redirect-page { margin-block: 64px; max-width: 800px; }
+.redirect-page h1 { font-size: 2.5rem; }
+.redirect-page p { margin-top: 18px; }
+.redirect-page a { color: var(--accent); }
+@media (max-width: 900px) {
+  .fsae-opening, .fsae-component-grid { gap: 28px; }
+  .fsae-opening .case-cover img { height: 260px; }
+  .fsae-visual img { height: 220px; }
+}
+@media (max-width: 760px) {
+  .fsae-opening { grid-template-columns: 1fr; margin-top: 32px; gap: 26px; }
+  .fsae-opening .case-cover img { height: 230px; }
+  .fsae-component-grid { grid-template-columns: 1fr; gap: 24px; }
+  .fsae-page .case-facts { grid-template-columns: 1fr; gap: 13px; }
+  .fsae-page .case-facts > div { display: grid; grid-template-columns: 100px 1fr; gap: 16px; }
+  .fsae-component { padding-block: 30px; }
+  .fsae-contents a { padding: 7px 11px; }
+  .fsae-archive { padding-inline: 14px; }
+  .upcoming-grid { grid-template-columns: 1fr; gap: 26px; }
+  .upcoming-section { padding-block: 32px 40px; }
+}
+
