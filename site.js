@@ -3,6 +3,7 @@
   if (!dialog || typeof dialog.showModal !== 'function') return;
 
   const image = dialog.querySelector('.dialog-image img');
+  const imageFrame = dialog.querySelector('.dialog-image');
   const caption = dialog.querySelector('.dialog-caption');
   const originalLink = dialog.querySelector('.dialog-original');
   const closeButton = dialog.querySelector('.dialog-close');
@@ -18,6 +19,13 @@
       image.alt = thumbnail.alt;
       caption.textContent = thumbnail.alt;
       originalLink.href = link.href;
+      const isCadStage = link.hasAttribute('data-cad-crop');
+      imageFrame.classList.toggle('cad-crop', isCadStage);
+      ['--cad-scale', '--cad-left', '--cad-top'].forEach(property => {
+        if (isCadStage) imageFrame.style.setProperty(property, link.style.getPropertyValue(property));
+        else imageFrame.style.removeProperty(property);
+      });
+      originalLink.textContent = isCadStage ? 'Open full screenshot sequence' : 'Open original image';
       document.body.classList.add('dialog-open');
       dialog.showModal();
       closeButton.focus();
@@ -36,3 +44,4 @@
     trigger?.focus();
   });
 })();
+

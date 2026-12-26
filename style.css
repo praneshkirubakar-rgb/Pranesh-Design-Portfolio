@@ -380,6 +380,31 @@ h2 { font-size: clamp(1.65rem, 2.8vw, 2.15rem); line-height: 1.25; letter-spacin
   .upcoming-section { padding-block: 32px 40px; }
 }
 
+/* CAD development sequences: display regions of the original report figures. */
+.cad-progression { margin-top: 30px; }
+.cad-progression-heading { margin-bottom: 18px; }
+.cad-progression-heading h3 { font-size: 1.3rem; letter-spacing: -.025em; line-height: 1.4; }
+.cad-progression-heading > p { margin-top: 7px; color: var(--muted); font-size: .875rem; }
+.cad-stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; list-style: none; padding: 0; margin: 0; }
+.cad-stage { min-width: 0; }
+.cad-stage figure { margin: 0; }
+.cad-stage-image { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: #e9ebef; cursor: zoom-in; }
+.cad-stage-image:hover { border-color: #929ba6; }
+.cad-stage-image:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.cad-crop > img { position: absolute; display: block; width: var(--cad-scale); max-width: none; height: auto; max-height: none; left: var(--cad-left); top: var(--cad-top); object-fit: initial; }
+.cad-enlarge { position: absolute; right: 9px; bottom: 9px; padding: 3px 9px; border: 1px solid #d4d8dd; border-radius: 4px; background: rgba(255,255,255,.95); color: var(--ink); font-size: .875rem; line-height: 1.5; }
+.cad-stage figcaption { margin-top: 16px; }
+.cad-stage-date { font-size: .875rem; font-weight: 550; color: var(--accent); }
+.cad-stage h4 { font-size: 1.05rem; line-height: 1.45; letter-spacing: -.015em; margin-block: 6px 8px; }
+.cad-stage figcaption > p:last-child { color: var(--muted); font-size: 1rem; line-height: 1.7; }
+.dialog-image.cad-crop { display: block; position: relative; overflow: hidden; aspect-ratio: 16 / 9; width: min(100%, 128dvh); margin-inline: auto; }
+@media (max-width: 900px) { .cad-stages { gap: 18px; } }
+@media (max-width: 760px) {
+  .cad-progression { margin-top: 25px; }
+  .cad-stages { grid-template-columns: 1fr; gap: 28px; }
+  .cad-stage figcaption { margin-top: 12px; }
+}
+
 /* About Me opening */
 .about-hero { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 64px; padding-block: 64px 58px; border-bottom: 1px solid var(--line); }
 .about-introduction { max-width: 65ch; }
